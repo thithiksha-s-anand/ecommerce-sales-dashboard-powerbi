@@ -102,7 +102,7 @@ These challenges strengthened my understanding of how data analytics and busines
 
 Through this project, I gained hands-on experience in:
 
-- SQL fundamentals
+- SQL 
 - Data modeling
 - DAX calculations
 - KPI Development
