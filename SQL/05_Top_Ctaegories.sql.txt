@@ -1,0 +1,11 @@
+SELECT
+    pct.product_category_name_english,
+    COUNT(oi.order_id) AS Items_Sold
+FROM order_items oi
+JOIN products pr
+ON oi.product_id = pr.product_id
+JOIN product_category_name_translation pct
+ON pr.product_category_name = pct.product_category_name
+GROUP BY pct.product_category_name_english
+ORDER BY Items_Sold DESC
+LIMIT 10;
